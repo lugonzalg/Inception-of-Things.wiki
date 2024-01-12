@@ -24,3 +24,10 @@ Requisitos del módulo.
 3. Las máquinas deben ser ejecutadas con Vagrant.
 https://developer.hashicorp.com/vagrant/docs/multi-machine
 
+## SSH
+
+Crear clave privada para conexión sin SSH a los hosts.
+
+Dependencias de VBox
+
+sudo apt install qemu-kvm libvirt-daemon-system
